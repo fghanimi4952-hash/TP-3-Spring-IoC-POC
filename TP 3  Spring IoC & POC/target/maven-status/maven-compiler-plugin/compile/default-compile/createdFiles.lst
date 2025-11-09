@@ -1,0 +1,10 @@
+config/DaoAliasConfig.class
+dao/DaoImpl.class
+metier/MetierImpl.class
+dao/DaoApi.class
+dao/IDao.class
+presentation/Presentation2.class
+config/PropertyDrivenConfig.class
+dao/DaoImpl2.class
+metier/IMetier.class
+dao/DaoFile.class
